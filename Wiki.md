@@ -1,1 +1,2 @@
-Welcome to the fet wiki!
+## About Fet Config
+`AutoRoot`,when you compile your fet template code to `html/template`,if `AutoRoot` is true, then the variables what you didn't assigned in the template will be treated as the template data.for example,`$Result` is a variable not found in the assigned variables, when `AutoRoot` is true, it will compiled to `$.Result`, otherwise, it will compiled to variable `$Result`, to output `$.Result`, you need use `$ROOT.Result` to describe it's a template data.  
